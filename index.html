@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نحن لا نحاول كشف عيوبك، بل نحاول معرفة أين أخفيتها</title>
+<meta name="description" content="لأنك أعمق مما تبدو.. ولأن في داخلك ما لا يراه الآخرون. تحميل الكتاب كملف PDF.">
+<meta name="theme-color" content="#0a0908">
+<meta property="og:type" content="book">
+<meta property="og:title" content="نحن لا نحاول كشف عيوبك، بل نحاول معرفة أين أخفيتها">
+<meta property="og:description" content="لأنك أعمق مما تبدو.. ولأن في داخلك ما لا يراه الآخرون. تحميل الكتاب كملف PDF.">
+<meta property="og:image" content="https://mohamedfawzym20.github.io/book/cover.jpg">
+<meta property="og:url" content="https://mohamedfawzym20.github.io/book/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0908'/%3E%3Cpath d='M32 12l6 14 14 6-14 6-6 14-6-14-14-6 14-6z' fill='%23c9a24a'/%3E%3C/svg%3E">
+<style>
+  @font-face{font-family:'Amiri';src:url('fonts/amiri-700-arabic.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF;}
+  @font-face{font-family:'Amiri';src:url('fonts/amiri-700-latin.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC;}
+  @font-face{font-family:'Cairo';src:url('fonts/cairo-400-arabic.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011,U+204F,U+2E41;}
+  @font-face{font-family:'Cairo';src:url('fonts/cairo-400-latin.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC;}
+  @font-face{font-family:'Cairo';src:url('fonts/cairo-700-arabic.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011,U+204F,U+2E41;}
+  @font-face{font-family:'Cairo';src:url('fonts/cairo-700-latin.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC;}
+
+  :root{
+    --gold:#c9a24a;
+    --gold-soft:#e3c88a;
+    --cream:#ece3d2;
+    --muted:#9b9082;
+    --ink:#0a0908;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh;
+    background:
+      radial-gradient(1100px 620px at 50% -8%, rgba(201,162,74,.16), rgba(201,162,74,0) 62%),
+      radial-gradient(700px 500px at 88% 108%, rgba(120,92,40,.14), rgba(0,0,0,0) 70%),
+      radial-gradient(700px 500px at 6% 92%, rgba(90,70,35,.12), rgba(0,0,0,0) 70%),
+      linear-gradient(180deg,#0c0b09 0%,#090807 55%,#060505 100%);
+    background-attachment:fixed;
+    color:var(--cream);
+    font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    display:grid;
+    grid-template-rows:1fr auto;
+    justify-items:center;
+    padding:clamp(22px,5vw,56px) clamp(16px,4vw,40px) 22px;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background:radial-gradient(120% 90% at 50% 40%, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%);
+    z-index:0;
+  }
+  .wrap{
+    position:relative;
+    z-index:1;
+    align-self:center;
+    width:100%;
+    max-width:1000px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:clamp(26px,4vw,44px);
+  }
+  .cover{
+    width:min(74vw,300px);
+    flex:0 0 auto;
+  }
+  .cover img{
+    display:block;
+    width:100%;
+    height:auto;
+    border-radius:8px;
+    border:1px solid rgba(201,162,74,.38);
+    box-shadow:0 34px 70px rgba(0,0,0,.72), 0 0 0 6px rgba(255,255,255,.018), 0 0 60px rgba(201,162,74,.13);
+  }
+  .info{
+    text-align:center;
+    max-width:640px;
+  }
+  h1{
+    font-family:'Amiri',Georgia,serif;
+    font-weight:700;
+    font-size:clamp(1.65rem,5.4vw,2.9rem);
+    line-height:1.45;
+    margin:0 0 18px;
+    background:linear-gradient(180deg,#f2dcae 0%,#d8b46a 46%,#a97f36 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-wrap:balance;
+    filter:drop-shadow(0 2px 14px rgba(201,162,74,.16));
+  }
+  .orn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    margin:0 auto 22px;
+    max-width:280px;
+    color:var(--gold);
+  }
+  .orn span{
+    height:1px;
+    flex:1;
+    background:linear-gradient(90deg,rgba(201,162,74,0),rgba(201,162,74,.75),rgba(201,162,74,0));
+  }
+  .orn i{font-style:normal;font-size:.7rem;line-height:1;opacity:.9}
+  .blurb{
+    font-size:clamp(1rem,3.6vw,1.18rem);
+    line-height:2;
+    color:var(--cream);
+    opacity:.92;
+    margin:0 0 30px;
+    text-wrap:balance;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:11px;
+    padding:16px 42px;
+    border-radius:999px;
+    font-family:'Cairo',sans-serif;
+    font-weight:700;
+    font-size:clamp(1.02rem,3.8vw,1.15rem);
+    color:#1b1409;
+    text-decoration:none;
+    background:linear-gradient(180deg,#eed9a6 0%,#d3ae67 45%,#b98f3f 100%);
+    border:1px solid rgba(255,238,197,.55);
+    box-shadow:0 16px 34px rgba(201,162,74,.22), inset 0 1px 0 rgba(255,255,255,.45);
+    transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 22px 44px rgba(201,162,74,.3), inset 0 1px 0 rgba(255,255,255,.5);filter:brightness(1.04)}
+  .btn:active{transform:translateY(0)}
+  .btn svg{width:20px;height:20px;flex:0 0 auto}
+  .meta{
+    margin:18px 0 0;
+    font-size:.86rem;
+    letter-spacing:.02em;
+    color:var(--muted);
+  }
+  footer{
+    position:relative;
+    z-index:1;
+    padding-top:clamp(26px,5vw,44px);
+    font-size:.82rem;
+    color:rgba(155,144,130,.75);
+    letter-spacing:.04em;
+  }
+  @media (min-width:820px){
+    .wrap{flex-direction:row;align-items:center;justify-content:center;gap:clamp(40px,6vw,76px)}
+    .cover{width:min(34vw,330px)}
+    .info{text-align:right;max-width:520px}
+    .orn{margin-right:0;margin-left:auto}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="cover">
+      <img src="cover.jpg" width="876" height="1240" alt="غلاف الكتاب: نحن لا نحاول كشف عيوبك، بل نحاول معرفة أين أخفيتها">
+    </div>
+    <div class="info">
+      <h1>نحن لا نحاول كشف عيوبك،<br>بل نحاول معرفة أين أخفيتها</h1>
+      <div class="orn"><span></span><i>&#9670;</i><span></span></div>
+      <p class="blurb">لأنك أعمق مما تبدو.. ولأن في داخلك ما لا يراه الآخرون.</p>
+      <a class="btn" href="book.pdf" download="نحن لا نحاول كشف عيوبك.pdf" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4 20h16"/>
+        </svg>
+        تحميل الكتاب
+      </a>
+      <p class="meta">ملف PDF &middot; 419 صفحة &middot; 5.1 ميجابايت</p>
+    </div>
+  </main>
+  <footer>محمد فوزي</footer>
+</body>
+</html>
